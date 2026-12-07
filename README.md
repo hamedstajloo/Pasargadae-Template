@@ -24,4 +24,16 @@ bash <(curl -fsSL https://raw.githubusercontent.com/hamedstajloo/Pasargadae-Temp
 
 ---
 
-<p align="center">ساخته شده توسط بمبئ | VPN با ♥️</p># Pasargadae-Template
+## 🤝 مشارکت
+
+در صورت تمایل می‌توانید پیشنهادات و Pull Requestهای خود را ارسال کنید.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+<p align="center">ساخته شده با ❤️ توسط بمبئ | VPN</p>
